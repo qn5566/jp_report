@@ -1,72 +1,72 @@
 {
-  "updated_at": "2026-11-29 10:44:31",
+  "updated_at": "2026-11-30 11:18:42",
   "snow_king": {
-    "name": "志賀高原",
-    "stat": "24h 新雪 +24cm"
+    "name": "二世谷聯合",
+    "stat": "今日無明顯降雪"
   },
   "depth_king": {
     "name": "志賀高原",
-    "stat": "預估積雪 14cm"
+    "stat": "預估積雪 13cm"
   },
   "sunny_pick": {
-    "name": "富士天神山",
-    "stat": "晴天率 90%"
+    "name": "白馬八方尾根",
+    "stat": "晴天率 91%"
   },
   "resorts": {
     "二世谷聯合": {
-      "snowfall_cm": 4,
-      "depth_cm": 4,
-      "sunny_pct": 84
+      "snowfall_cm": 0,
+      "depth_cm": 9,
+      "sunny_pct": 46
     },
     "留壽都": {
-      "snowfall_cm": 2,
-      "depth_cm": 2,
-      "sunny_pct": 86
+      "snowfall_cm": 0,
+      "depth_cm": 10,
+      "sunny_pct": 34
     },
     "喜樂樂": {
-      "snowfall_cm": 3,
-      "depth_cm": 4,
-      "sunny_pct": 89
+      "snowfall_cm": 0,
+      "depth_cm": 11,
+      "sunny_pct": 55
     },
     "富良野": {
-      "snowfall_cm": 2,
-      "depth_cm": 2,
-      "sunny_pct": 89
+      "snowfall_cm": 0,
+      "depth_cm": 3,
+      "sunny_pct": 33
     },
     "星野TOMAMU": {
-      "snowfall_cm": 1,
-      "depth_cm": 1,
-      "sunny_pct": 68
+      "snowfall_cm": 0,
+      "depth_cm": 2,
+      "sunny_pct": 45
     },
     "白馬八方尾根": {
       "snowfall_cm": 0,
       "depth_cm": 5,
-      "sunny_pct": 23
+      "sunny_pct": 91
     },
     "野澤溫泉": {
       "snowfall_cm": 0,
-      "depth_cm": 1,
-      "sunny_pct": 4
+      "depth_cm": 0,
+      "sunny_pct": 91
     },
     "志賀高原": {
-      "snowfall_cm": 24,
-      "depth_cm": 14,
-      "sunny_pct": 23
+      "snowfall_cm": 0,
+      "depth_cm": 13,
+      "sunny_pct": 91
     },
     "苗場滑雪場": {
-      "snowfall_cm": 11,
-      "depth_cm": 13,
-      "sunny_pct": 10
+      "snowfall_cm": 0,
+      "depth_cm": 11,
+      "sunny_pct": 91
     },
     "GALA湯澤": {
       "snowfall_cm": 0,
-      "depth_cm": 5,
-      "sunny_pct": 15
+      "depth_cm": 2,
+      "sunny_pct": 91
     },
     "藏王溫泉": {
-      "snowfall_cm": 5,
-      "depth_cm": 4,
-      "sunny_pct": 15
+      "snowfall_cm": 0,
+      "depth_cm": 5,
+      "sunny_pct": 86
     },
     "富士天神山": {
       "snowfall_cm": 0,
