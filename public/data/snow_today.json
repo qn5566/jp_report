@@ -1,77 +1,77 @@
 {
-  "updated_at": "2026-11-30 11:18:42",
+  "updated_at": "2026-12-01 18:39:20",
   "snow_king": {
-    "name": "二世谷聯合",
-    "stat": "今日無明顯降雪"
+    "name": "喜樂樂",
+    "stat": "24h 新雪 +4cm"
   },
   "depth_king": {
     "name": "志賀高原",
-    "stat": "預估積雪 13cm"
+    "stat": "預估積雪 10cm"
   },
   "sunny_pick": {
-    "name": "白馬八方尾根",
-    "stat": "晴天率 91%"
+    "name": "野澤溫泉",
+    "stat": "晴天率 92%"
   },
   "resorts": {
     "二世谷聯合": {
-      "snowfall_cm": 0,
-      "depth_cm": 9,
-      "sunny_pct": 46
+      "snowfall_cm": 1,
+      "depth_cm": 4,
+      "sunny_pct": 43
     },
     "留壽都": {
-      "snowfall_cm": 0,
-      "depth_cm": 10,
-      "sunny_pct": 34
+      "snowfall_cm": 3,
+      "depth_cm": 3,
+      "sunny_pct": 30
     },
     "喜樂樂": {
-      "snowfall_cm": 0,
-      "depth_cm": 11,
-      "sunny_pct": 55
+      "snowfall_cm": 4,
+      "depth_cm": 4,
+      "sunny_pct": 1
     },
     "富良野": {
-      "snowfall_cm": 0,
-      "depth_cm": 3,
-      "sunny_pct": 33
+      "snowfall_cm": 1,
+      "depth_cm": 1,
+      "sunny_pct": 3
     },
     "星野TOMAMU": {
-      "snowfall_cm": 0,
-      "depth_cm": 2,
-      "sunny_pct": 45
+      "snowfall_cm": 4,
+      "depth_cm": 4,
+      "sunny_pct": 4
     },
     "白馬八方尾根": {
       "snowfall_cm": 0,
-      "depth_cm": 5,
+      "depth_cm": 1,
       "sunny_pct": 91
     },
     "野澤溫泉": {
       "snowfall_cm": 0,
       "depth_cm": 0,
-      "sunny_pct": 91
+      "sunny_pct": 92
     },
     "志賀高原": {
       "snowfall_cm": 0,
-      "depth_cm": 13,
+      "depth_cm": 10,
       "sunny_pct": 91
     },
     "苗場滑雪場": {
       "snowfall_cm": 0,
-      "depth_cm": 11,
+      "depth_cm": 8,
       "sunny_pct": 91
     },
     "GALA湯澤": {
       "snowfall_cm": 0,
-      "depth_cm": 2,
-      "sunny_pct": 91
+      "depth_cm": 0,
+      "sunny_pct": 92
     },
     "藏王溫泉": {
       "snowfall_cm": 0,
-      "depth_cm": 5,
-      "sunny_pct": 86
+      "depth_cm": 2,
+      "sunny_pct": 47
     },
     "富士天神山": {
       "snowfall_cm": 0,
       "depth_cm": 0,
-      "sunny_pct": 90
+      "sunny_pct": 91
     }
   }
 }
