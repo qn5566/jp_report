@@ -1,57 +1,52 @@
 {
-  "updated_at": "2026-12-07 11:09:50",
+  "updated_at": "2026-12-08 15:56:22",
   "snow_king": {
-    "name": "喜樂樂",
-    "stat": "24h 新雪 +3cm"
+    "name": "星野TOMAMU",
+    "stat": "24h 新雪 +9cm"
   },
   "depth_king": {
-    "name": "喜樂樂",
-    "stat": "預估積雪 28cm"
+    "name": "星野TOMAMU",
+    "stat": "預估積雪 36cm"
   },
   "sunny_pick": {
-    "name": "二世谷聯合",
+    "name": "富士天神山",
     "stat": "晴天率 90%"
   },
   "resorts": {
     "二世谷聯合": {
-      "snowfall_cm": 1,
-      "depth_cm": 18,
-      "sunny_pct": 90
+      "snowfall_cm": 5,
+      "depth_cm": 23,
+      "sunny_pct": 2
     },
     "留壽都": {
-      "snowfall_cm": 1,
-      "depth_cm": 16,
-      "sunny_pct": 87
+      "snowfall_cm": 5,
+      "depth_cm": 22,
+      "sunny_pct": 1
     },
     "喜樂樂": {
-      "snowfall_cm": 3,
-      "depth_cm": 28,
-      "sunny_pct": 26
+      "snowfall_cm": 6,
+      "depth_cm": 33,
+      "sunny_pct": 0
     },
     "富良野": {
-      "snowfall_cm": 0,
-      "depth_cm": 16,
-      "sunny_pct": 88
+      "snowfall_cm": 5,
+      "depth_cm": 17,
+      "sunny_pct": 0
     },
     "星野TOMAMU": {
-      "snowfall_cm": 0,
-      "depth_cm": 28,
-      "sunny_pct": 81
+      "snowfall_cm": 9,
+      "depth_cm": 36,
+      "sunny_pct": 0
     },
     "白馬八方尾根": {
       "snowfall_cm": 0,
       "depth_cm": 0,
-      "sunny_pct": 36
-    },
-    "野澤溫泉": {
-      "snowfall_cm": 0,
-      "depth_cm": 0,
-      "sunny_pct": 48
+      "sunny_pct": 7
     },
     "志賀高原": {
       "snowfall_cm": 0,
       "depth_cm": 0,
-      "sunny_pct": 15
+      "sunny_pct": 0
     },
     "苗場滑雪場": {
       "snowfall_cm": 0,
@@ -61,7 +56,7 @@
     "GALA湯澤": {
       "snowfall_cm": 0,
       "depth_cm": 0,
-      "sunny_pct": 43
+      "sunny_pct": 0
     },
     "藏王溫泉": {
       "snowfall_cm": 0,
@@ -71,7 +66,7 @@
     "富士天神山": {
       "snowfall_cm": 0,
       "depth_cm": 0,
-      "sunny_pct": 0
+      "sunny_pct": 90
     }
   }
 }
