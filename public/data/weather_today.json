@@ -1,66 +1,66 @@
 {
-  "updated_at": "2026-12-09 14:12:20",
+  "updated_at": "2026-12-10 18:06:52",
   "source": "Japan Meteorological Agency (JMA) 官方開放數據",
   "cities": [
     {
       "key": "tokyo",
       "name": "東京",
       "name_en": "Tokyo",
-      "weather": "雨 時々 くもり",
+      "weather": "雨",
       "icon": "🌧️",
       "pop": "70%",
-      "temp_min": "12°C",
-      "temp_max": "14°C"
+      "temp_min": "8°C",
+      "temp_max": "13°C"
     },
     {
       "key": "osaka",
       "name": "大阪",
       "name_en": "Osaka",
-      "weather": "くもり 所により 夕方 まで 雨",
+      "weather": "雨",
       "icon": "🌧️",
-      "pop": "20%",
-      "temp_min": "17°C",
-      "temp_max": "17°C"
+      "pop": "80%",
+      "temp_min": "12°C",
+      "temp_max": "18°C"
     },
     {
       "key": "kyoto",
       "name": "京都",
       "name_en": "Kyoto",
-      "weather": "くもり 所により 雨",
+      "weather": "雨",
       "icon": "🌧️",
-      "pop": "30%",
-      "temp_min": "16°C",
-      "temp_max": "16°C"
+      "pop": "70%",
+      "temp_min": "11°C",
+      "temp_max": "17°C"
     },
     {
       "key": "sapporo",
       "name": "札幌",
       "name_en": "Sapporo",
-      "weather": "雪 夜 くもり",
-      "icon": "❄️",
-      "pop": "30%",
-      "temp_min": "1°C",
-      "temp_max": "1°C"
+      "weather": "くもり 夜遅く 晴れ",
+      "icon": "☀️",
+      "pop": "0%",
+      "temp_min": "-6°C",
+      "temp_max": "0°C"
     },
     {
       "key": "fukuoka",
       "name": "福岡",
       "name_en": "Fukuoka",
-      "weather": "くもり 所により 雨",
+      "weather": "雨 夜遅く くもり",
       "icon": "🌧️",
-      "pop": "30%",
-      "temp_min": "17°C",
-      "temp_max": "17°C"
+      "pop": "50%",
+      "temp_min": "12°C",
+      "temp_max": "16°C"
     },
     {
       "key": "okinawa",
       "name": "沖繩",
       "name_en": "Okinawa",
-      "weather": "くもり 夕方 一時 雨 所により 雷 を伴う",
+      "weather": "くもり 所により 雨 で 雷を伴う",
       "icon": "🌧️",
-      "pop": "50%",
-      "temp_min": "27°C",
-      "temp_max": "27°C"
+      "pop": "40%",
+      "temp_min": "20°C",
+      "temp_max": "22°C"
     }
   ]
 }
