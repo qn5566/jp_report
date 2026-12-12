@@ -1,66 +1,66 @@
 {
-  "updated_at": "2026-12-11 19:42:44",
+  "updated_at": "2026-12-12 19:49:57",
   "source": "Japan Meteorological Agency (JMA) 官方開放數據",
   "cities": [
     {
       "key": "tokyo",
       "name": "東京",
       "name_en": "Tokyo",
-      "weather": "くもり",
+      "weather": "くもり 夜遅く 晴れ",
+      "icon": "☀️",
+      "pop": "20%",
+      "temp_min": "7°C",
+      "temp_max": "12°C"
+    },
+    {
+      "key": "osaka",
+      "name": "大阪",
+      "name_en": "Osaka",
+      "weather": "晴れ 夜のはじめ頃 くもり",
       "icon": "☀️",
       "pop": "10%",
       "temp_min": "9°C",
       "temp_max": "14°C"
     },
     {
-      "key": "osaka",
-      "name": "大阪",
-      "name_en": "Osaka",
-      "weather": "くもり",
-      "icon": "☀️",
-      "pop": "10%",
-      "temp_min": "11°C",
-      "temp_max": "17°C"
-    },
-    {
       "key": "kyoto",
       "name": "京都",
       "name_en": "Kyoto",
-      "weather": "くもり 所により 雨",
+      "weather": "晴れ 夜のはじめ頃 くもり 所により 夜のはじめ頃 まで 雨",
       "icon": "🌧️",
       "pop": "20%",
-      "temp_min": "9°C",
-      "temp_max": "17°C"
+      "temp_min": "8°C",
+      "temp_max": "13°C"
     },
     {
       "key": "sapporo",
       "name": "札幌",
       "name_en": "Sapporo",
-      "weather": "くもり 夜 雪",
+      "weather": "くもり 夜のはじめ頃 雪",
       "icon": "❄️",
-      "pop": "50%",
-      "temp_min": "-2°C",
+      "pop": "30%",
+      "temp_min": "-4°C",
       "temp_max": "0°C"
     },
     {
       "key": "fukuoka",
       "name": "福岡",
       "name_en": "Fukuoka",
-      "weather": "くもり",
+      "weather": "晴れ",
       "icon": "☀️",
-      "pop": "10%",
-      "temp_min": "10°C",
-      "temp_max": "15°C"
+      "pop": "0%",
+      "temp_min": "9°C",
+      "temp_max": "14°C"
     },
     {
       "key": "okinawa",
       "name": "沖繩",
       "name_en": "Okinawa",
-      "weather": "くもり 所により 夜のはじめ頃 雨",
+      "weather": "くもり 夜のはじめ頃 晴れ 所により 夜遅く 雨",
       "icon": "🌧️",
       "pop": "20%",
-      "temp_min": "21°C",
-      "temp_max": "24°C"
+      "temp_min": "22°C",
+      "temp_max": "27°C"
     }
   ]
 }
