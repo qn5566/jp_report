@@ -1,66 +1,66 @@
 {
-  "updated_at": "2026-12-14 18:14:59",
+  "updated_at": "2026-12-16 00:10:26",
   "source": "Japan Meteorological Agency (JMA) 官方開放數據",
   "cities": [
     {
       "key": "tokyo",
       "name": "東京",
       "name_en": "Tokyo",
-      "weather": "雨 夜のはじめ頃 くもり",
-      "icon": "🌧️",
-      "pop": "50%",
-      "temp_min": "6°C",
+      "weather": "くもり",
+      "icon": "☀️",
+      "pop": "10%",
+      "temp_min": "5°C",
       "temp_max": "10°C"
     },
     {
       "key": "osaka",
       "name": "大阪",
       "name_en": "Osaka",
-      "weather": "くもり 所により 雨",
+      "weather": "くもり 所により 夜のはじめ頃 まで 雨",
       "icon": "🌧️",
-      "pop": "40%",
-      "temp_min": "10°C",
-      "temp_max": "13°C"
+      "pop": "20%",
+      "temp_min": "8°C",
+      "temp_max": "14°C"
     },
     {
       "key": "kyoto",
       "name": "京都",
       "name_en": "Kyoto",
-      "weather": "くもり 所により 雨",
-      "icon": "🌧️",
-      "pop": "40%",
-      "temp_min": "10°C",
-      "temp_max": "13°C"
+      "weather": "くもり 夜のはじめ頃 晴れ",
+      "icon": "☀️",
+      "pop": "10%",
+      "temp_min": "7°C",
+      "temp_max": "14°C"
     },
     {
       "key": "sapporo",
       "name": "札幌",
       "name_en": "Sapporo",
-      "weather": "雪 夜のはじめ頃 くもり",
+      "weather": "晴れ 夜遅く くもり 所により 雪",
       "icon": "❄️",
-      "pop": "30%",
-      "temp_min": "-6°C",
-      "temp_max": "0°C"
+      "pop": "10%",
+      "temp_min": "-4°C",
+      "temp_max": "4°C"
     },
     {
       "key": "fukuoka",
       "name": "福岡",
       "name_en": "Fukuoka",
-      "weather": "雨 夜遅く くもり",
-      "icon": "🌧️",
-      "pop": "50%",
-      "temp_min": "12°C",
-      "temp_max": "16°C"
+      "weather": "晴れ 夜 くもり",
+      "icon": "☀️",
+      "pop": "10%",
+      "temp_min": "11°C",
+      "temp_max": "14°C"
     },
     {
       "key": "okinawa",
       "name": "沖繩",
       "name_en": "Okinawa",
-      "weather": "くもり 所により 雨",
+      "weather": "くもり 夜のはじめ頃 晴れ 所により 夜のはじめ頃 まで 雨",
       "icon": "🌧️",
       "pop": "20%",
-      "temp_min": "21°C",
-      "temp_max": "23°C"
+      "temp_min": "20°C",
+      "temp_max": "24°C"
     }
   ]
 }
