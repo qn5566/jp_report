@@ -1,65 +1,65 @@
 {
-  "updated_at": "2026-12-16 18:22:42",
+  "updated_at": "2026-12-17 10:39:11",
   "source": "Japan Meteorological Agency (JMA) 官方開放數據",
   "cities": [
     {
       "key": "tokyo",
       "name": "東京",
       "name_en": "Tokyo",
-      "weather": "くもり",
-      "icon": "☀️",
-      "pop": "10%",
-      "temp_min": "5°C",
+      "weather": "くもり 朝 から 昼過ぎ 雨 後 晴れ",
+      "icon": "🌧️",
+      "pop": "80%",
+      "temp_min": "8°C",
       "temp_max": "8°C"
     },
     {
       "key": "osaka",
       "name": "大阪",
       "name_en": "Osaka",
-      "weather": "くもり 所により 夜遅く 雨",
+      "weather": "雨 昼過ぎ から くもり",
       "icon": "🌧️",
-      "pop": "30%",
-      "temp_min": "10°C",
+      "pop": "80%",
+      "temp_min": "16°C",
       "temp_max": "16°C"
     },
     {
       "key": "kyoto",
       "name": "京都",
       "name_en": "Kyoto",
-      "weather": "くもり 所により 夜遅く 雨",
+      "weather": "雨 昼過ぎ から くもり",
       "icon": "🌧️",
-      "pop": "40%",
-      "temp_min": "10°C",
-      "temp_max": "15°C"
+      "pop": "90%",
+      "temp_min": "16°C",
+      "temp_max": "16°C"
     },
     {
       "key": "sapporo",
       "name": "札幌",
       "name_en": "Sapporo",
-      "weather": "晴れ",
-      "icon": "☀️",
+      "weather": "くもり 夕方 から 雨か雪",
+      "icon": "❄️",
       "pop": "0%",
-      "temp_min": "-4°C",
+      "temp_min": "5°C",
       "temp_max": "5°C"
     },
     {
       "key": "fukuoka",
       "name": "福岡",
       "name_en": "Fukuoka",
-      "weather": "雨",
+      "weather": "雨 昼前 から くもり 後 晴れ",
       "icon": "🌧️",
-      "pop": "90%",
-      "temp_min": "13°C",
-      "temp_max": "15°C"
+      "pop": "50%",
+      "temp_min": "14°C",
+      "temp_max": "16°C"
     },
     {
       "key": "okinawa",
       "name": "沖繩",
       "name_en": "Okinawa",
-      "weather": "くもり 夜のはじめ頃 晴れ 所により 雨",
+      "weather": "くもり 所により 夕方 まで 雨",
       "icon": "🌧️",
       "pop": "20%",
-      "temp_min": "21°C",
+      "temp_min": "24°C",
       "temp_max": "24°C"
     }
   ]
