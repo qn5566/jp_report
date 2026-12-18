@@ -1,77 +1,77 @@
 {
-  "updated_at": "2026-12-18 08:59:20",
+  "updated_at": "2026-12-19 08:58:41",
   "snow_king": {
-    "name": "留壽都",
-    "stat": "24h 新雪 +8cm"
+    "name": "富良野",
+    "stat": "24h 新雪 +4cm"
   },
   "depth_king": {
     "name": "喜樂樂",
-    "stat": "預估積雪 52cm"
+    "stat": "預估積雪 51cm"
   },
   "sunny_pick": {
-    "name": "富士天神山",
-    "stat": "晴天率 91%"
+    "name": "喜樂樂",
+    "stat": "晴天率 90%"
   },
   "resorts": {
     "二世谷聯合": {
-      "snowfall_cm": 1,
-      "depth_cm": 25,
-      "sunny_pct": 9
+      "snowfall_cm": 3,
+      "depth_cm": 26,
+      "sunny_pct": 79
     },
     "留壽都": {
-      "snowfall_cm": 8,
-      "depth_cm": 23,
-      "sunny_pct": 18
+      "snowfall_cm": 2,
+      "depth_cm": 21,
+      "sunny_pct": 75
     },
     "喜樂樂": {
-      "snowfall_cm": 7,
-      "depth_cm": 52,
-      "sunny_pct": 13
+      "snowfall_cm": 1,
+      "depth_cm": 51,
+      "sunny_pct": 90
     },
     "富良野": {
       "snowfall_cm": 4,
-      "depth_cm": 13,
-      "sunny_pct": 3
+      "depth_cm": 20,
+      "sunny_pct": 89
     },
     "星野TOMAMU": {
       "snowfall_cm": 3,
-      "depth_cm": 32,
-      "sunny_pct": 27
+      "depth_cm": 36,
+      "sunny_pct": 72
     },
     "白馬八方尾根": {
       "snowfall_cm": 0,
       "depth_cm": 1,
-      "sunny_pct": 58
+      "sunny_pct": 85
     },
     "野澤溫泉": {
       "snowfall_cm": 0,
       "depth_cm": 0,
-      "sunny_pct": 44
+      "sunny_pct": 23
     },
     "志賀高原": {
       "snowfall_cm": 0,
       "depth_cm": 3,
-      "sunny_pct": 0
+      "sunny_pct": 83
     },
     "苗場滑雪場": {
       "snowfall_cm": 0,
-      "depth_cm": 1,
-      "sunny_pct": 59
+      "depth_cm": 3,
+      "sunny_pct": 63
     },
     "GALA湯澤": {
       "snowfall_cm": 0,
       "depth_cm": 0,
-      "sunny_pct": 42
+      "sunny_pct": 15
     },
     "藏王溫泉": {
-      "snowfall_cm": 2,
-      "depth_cm": 7,
-      "sunny_pct": 41
+      "snowfall_cm": 1,
+      "depth_cm": 8,
+      "sunny_pct": 17
     },
     "富士天神山": {
       "snowfall_cm": 0,
       "depth_cm": 0,
-      "sunny_pct": 91
+      "sunny_pct": 82
     }
   }
 }
