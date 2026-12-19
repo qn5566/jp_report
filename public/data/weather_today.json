@@ -1,66 +1,66 @@
 {
-  "updated_at": "2026-12-19 08:58:42",
+  "updated_at": "2026-12-20 08:37:53",
   "source": "Japan Meteorological Agency (JMA) 官方開放數據",
   "cities": [
     {
       "key": "tokyo",
       "name": "東京",
       "name_en": "Tokyo",
-      "weather": "くもり",
-      "icon": "☀️",
-      "pop": "10%",
-      "temp_min": "14°C",
-      "temp_max": "14°C"
+      "weather": "雨か雪",
+      "icon": "❄️",
+      "pop": "80%",
+      "temp_min": "6°C",
+      "temp_max": "10°C"
     },
     {
       "key": "osaka",
       "name": "大阪",
       "name_en": "Osaka",
-      "weather": "くもり 所により 雨",
+      "weather": "雨 時々 くもり",
       "icon": "🌧️",
-      "pop": "20%",
-      "temp_min": "14°C",
-      "temp_max": "14°C"
+      "pop": "80%",
+      "temp_min": "10°C",
+      "temp_max": "12°C"
     },
     {
       "key": "kyoto",
       "name": "京都",
       "name_en": "Kyoto",
-      "weather": "くもり 所により 夕方 から 雨",
+      "weather": "雨 時々 くもり",
       "icon": "🌧️",
-      "pop": "10%",
-      "temp_min": "14°C",
-      "temp_max": "14°C"
+      "pop": "60%",
+      "temp_min": "10°C",
+      "temp_max": "10°C"
     },
     {
       "key": "sapporo",
       "name": "札幌",
       "name_en": "Sapporo",
-      "weather": "くもり 時々 雪 で ふぶく",
+      "weather": "くもり 朝 から 昼前 雪 で ふぶく",
       "icon": "❄️",
-      "pop": "30%",
-      "temp_min": "-2°C",
-      "temp_max": "-2°C"
+      "pop": "50%",
+      "temp_min": "-4°C",
+      "temp_max": "-4°C"
     },
     {
       "key": "fukuoka",
       "name": "福岡",
       "name_en": "Fukuoka",
-      "weather": "くもり 所により 雨",
+      "weather": "雨 夜 くもり 所により 夜遅く 雷",
       "icon": "🌧️",
-      "pop": "20%",
-      "temp_min": "14°C",
-      "temp_max": "14°C"
+      "pop": "80%",
+      "temp_min": "11°C",
+      "temp_max": "11°C"
     },
     {
       "key": "okinawa",
       "name": "沖繩",
       "name_en": "Okinawa",
-      "weather": "雨 夕方 まで 時々 くもり 所により 昼過ぎ まで 雷を伴い 激しく 降る",
+      "weather": "雨 昼過ぎ から 時々 くもり 所により 昼前 まで 雷 を伴う",
       "icon": "🌧️",
-      "pop": "80%",
-      "temp_min": "25°C",
-      "temp_max": "25°C"
+      "pop": "60%",
+      "temp_min": "22°C",
+      "temp_max": "24°C"
     }
   ]
 }
