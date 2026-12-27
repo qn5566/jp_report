@@ -1,7 +1,7 @@
 {
   "base": "JPY",
-  "updated_at": "2026-12-26 09:43:43",
-  "date": "2026-12-26",
+  "updated_at": "2026-12-27 09:12:52",
+  "date": "2026-12-27",
   "source": "ExchangeRate-API Open",
   "rates": {
     "TWD": 0.2038,
@@ -13,6 +13,6 @@
   "jpy_per_unit": {
     "TWD": 4.91,
     "HKD": 20.65,
-    "USD": 161.89
+    "USD": 161.92
   }
 }
